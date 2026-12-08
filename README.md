@@ -2,12 +2,16 @@
 # Sumit Gupta | Enterprise Database & Cloud Architect | Database Engineering & Migration Specialist | Multi-Cloud Architecture | Database Security & Governance | IT Service Delivery Management
 
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Database-Architecture-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Multi--Cloud-AWS%20%7C%20Azure%20%7C%20OCI-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI-Database%20Engineering-purple?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Graph-Neo4j-green?style=for-the-badge" />
-</p>
+
+![Database Architecture](https://img.shields.io/badge/Database-Architecture-blue?style=for-the-badge)
+![Multi Cloud](https://img.shields.io/badge/Multi--Cloud-AWS%20%7C%20Azure%20%7C%20OCI-orange?style=for-the-badge)
+![AI Database Engineering](https://img.shields.io/badge/AI-Database%20Engineering-purple?style=for-the-badge)
+![Graph Database](https://img.shields.io/badge/Graph-Neo4j-green?style=for-the-badge)
+![MongoDB](https://img.shields.io/badge/NoSQL-MongoDB-green?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-blue?style=for-the-badge&logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Database-Oracle-red?style=for-the-badge&logo=oracle&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Cloud-Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+
 
 <p align="center">
   <a href="https://github.com/sumitmasters2007">
