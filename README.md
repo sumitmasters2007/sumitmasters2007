@@ -1,5 +1,5 @@
 
-# Sumit Gupta | Senior Database Engineer | Service Delivery Management| Certified Cybersecurity| Cloud Database Architect
+# Sumit Gupta | Enterprise Database & Cloud Architect | Database Engineering & Migration Specialist | Multi-Cloud Architecture | Database Security & Governance | IT Service Delivery Management
 
 
 <p align="center">
