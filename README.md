@@ -18,11 +18,9 @@
 
 ---
 
-## 👨‍💻 About Me
+$whoami
 
-## About Me
-
-I am a **Senior Database Engineer and Enterprise Database Architect** with **15+ years of experience** designing, architecting, implementing, optimizing, securing, and modernizing enterprise database environments across on-premises, hybrid-cloud, and multi-cloud platforms.
+I am a **Senior Database Engineer and Enterprise Database Architect** with **18+ years of experience** designing, architecting, implementing, optimizing, securing, and modernizing enterprise database environments across on-premises, hybrid-cloud, and multi-cloud platforms.
 
 My technical expertise spans multiple database technologies and architecture domains:
 
