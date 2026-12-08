@@ -20,11 +20,31 @@
 
 ## 👨‍💻 About Me
 
-I am a Senior Database Engineer and Enterprise Database Architect with **15+ years of experience** designing, implementing, optimizing, securing, and modernizing enterprise database environments.
+## About Me
 
-My expertise spans Oracle database engineering, multi-cloud database architecture, heterogeneous database migration, high availability, disaster recovery, database security, and emerging AI-driven database technologies.
+I am a **Senior Database Engineer and Enterprise Database Architect** with **15+ years of experience** designing, architecting, implementing, optimizing, securing, and modernizing enterprise database environments across on-premises, hybrid-cloud, and multi-cloud platforms.
 
-I enjoy solving complex database challenges and building scalable, secure, resilient, and intelligent data platforms.
+My technical expertise spans multiple database technologies and architecture domains:
+
+- **Oracle Database Engineering:** Oracle 19c, 23ai, RAC, Data Guard, ASM, Exadata, GoldenGate, SQL/PLSQL development, performance tuning, backup and recovery, high availability, and disaster recovery.
+
+- **NoSQL Database Technologies:** MongoDB, Amazon DynamoDB, document-oriented databases, key-value data stores, distributed database architectures, schema design, indexing, scalability, and performance optimization.
+
+- **Graph Database Technologies:** Neo4j, Cypher, graph data modeling, knowledge graphs, graph analytics, Graph Data Science, relationship-based querying, and enterprise knowledge graph architecture.
+
+- **PostgreSQL Database Engineering:** PostgreSQL administration, architecture, SQL/PLpgSQL development, query optimization, indexing, replication, high availability, backup and recovery, and database performance tuning.
+
+- **Heterogeneous Database Migrations:** End-to-end database migrations across Oracle, PostgreSQL, MongoDB, MySQL, SQL Server, Amazon Aurora, Amazon RDS, Amazon Redshift, Snowflake, and cloud-native database platforms. Experienced in migration assessment, schema conversion, data migration, validation, reconciliation, cutover planning, and post-migration optimization.
+
+- **Multi-Cloud Database Architecture:** AWS, Microsoft Azure, and Oracle Cloud Infrastructure (OCI), including cloud database modernization, migration strategies, infrastructure design, security, networking, and operational management.
+
+- **Database Security and Governance:** Database access controls, encryption, auditing, data protection, compliance, security architecture, and enterprise database governance.
+
+- **AI-Driven Database Technologies:** Oracle AI Database, AI Vector Search, vector embeddings, semantic search, Select AI, knowledge graphs, and Retrieval-Augmented Generation (RAG) architectures.
+
+I specialize in designing and delivering **scalable, secure, highly available, and resilient data platforms** that support mission-critical enterprise applications, complex data workloads, and digital transformation initiatives.
+
+I am passionate about solving complex database challenges, leading database modernization and migration initiatives, and leveraging emerging technologies to build intelligent, efficient, and future-ready enterprise data architectures.
 
 ```yaml
 name:         Sumit
